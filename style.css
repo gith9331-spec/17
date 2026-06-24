@@ -1,0 +1,39 @@
+body {
+    background: rgb(236, 234, 234);
+}
+
+.about-text{
+    background: seagreen;
+}
+.skills {
+   
+    background: salmon;
+}
+.contacts {
+   
+    background: rgb(220, 230, 132);
+}
+@media (max-width: 576px){
+    .hhh{
+        font-size: 50px;
+        font-weight: 100;
+    }
+}
+@media (max-width: 576px){
+    .mb-5{
+        font-size: 25px;
+        font-weight: 100;
+    }
+}
+@media (max-width: 576px){
+    .ccc{
+        font-size: 25px;
+        font-weight: 100;
+    }
+}
+@media (max-width: 576px){
+    .ooo{
+        font-size: 25px;
+        font-weight: 100;
+    }
+}
